@@ -1,2 +1,1 @@
-# RustyCam
-A open source hardware and software camera based on CM4 and IMX283 CMOS sensor
+RustyCam's goal is to be open source and replicate FujiFilm/Leica/Hasselblad colors with a film simulation and a lot of other cool features like :
